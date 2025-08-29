@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Generated Quotes</title></head>
+<body style="font-family:Arial; text-align:center; margin-top:20px;">
+    <h1>Generated Quote Images</h1>
+    <p><a href="{{ url_for('static', filename='outputs/' + zipfile) }}">⬇ Download All as ZIP</a></p>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+        {% for f in files %}
+        <div style="border:1px solid #ccc; padding:10px;">
+            <img src="{{ url_for('static', filename='outputs/' + f) }}" width="300"><br>
+            <a href="{{ url_for('static', filename='outputs/' + f) }}" download>Download</a>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

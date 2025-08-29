@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head><title>Quote Generator</title></head>
+<body style="font-family:Arial; text-align:center; margin-top:50px;">
+    <h1>Upload Excel File With Quotes</h1>
+    <form method="post" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".xlsx" required><br><br>
+
+        <label>Font Color:</label>
+        <input type="color" name="font_color" value="#FFFFFF"><br><br>
+        <label>Background Color:</label>
+        <input type="color" name="bg_color" value="#282828"><br><br>
+
+        <label>Add Stroke:</label>
+        <input type="checkbox" name="stroke" value="yes">
+        <input type="color" name="stroke_color" value="#000000">
+        <input type="number" name="stroke_size" value="2" min="1" max="10"><br><br>
+
+        <label>Add Shadow:</label>
+        <input type="checkbox" name="shadow" value="yes">
+        Offset X: <input type="number" name="shadow_x" value="3">
+        Offset Y: <input type="number" name="shadow_y" value="3"><br><br>
+
+        <input type="submit" value="Generate Images">
+    </form>
+</body>
+</html>
