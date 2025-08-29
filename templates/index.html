@@ -8,8 +8,21 @@
 
         <label>Font Color:</label>
         <input type="color" name="font_color" value="#FFFFFF"><br><br>
-        <label>Background Color:</label>
-        <input type="color" name="bg_color" value="#282828"><br><br>
+
+        <label>Top Gradient Color:</label>
+        <input type="color" name="top_color" value="#505050"><br><br>
+        <label>Bottom Gradient Color:</label>
+        <input type="color" name="bottom_color" value="#000000"><br><br>
+
+        <label>Quote Font Size:</label>
+        <input type="number" name="quote_size" value="72"><br><br>
+        <label>Author Font Size:</label>
+        <input type="number" name="author_size" value="48"><br><br>
+
+        <label>Quote Vertical Offset:</label>
+        <input type="number" name="quote_offset_y" value="0"><br><br>
+        <label>Author Vertical Offset:</label>
+        <input type="number" name="author_offset_y" value="0"><br><br>
 
         <label>Add Stroke:</label>
         <input type="checkbox" name="stroke" value="yes">
@@ -21,7 +34,8 @@
         Offset X: <input type="number" name="shadow_x" value="3">
         Offset Y: <input type="number" name="shadow_y" value="3"><br><br>
 
-        <input type="submit" value="Generate Images">
+        <input type="submit" name="preview" value="Preview First Row">
+        <input type="submit" value="Generate All">
     </form>
 </body>
 </html>
